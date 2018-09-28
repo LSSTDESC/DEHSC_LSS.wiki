@@ -75,7 +75,7 @@ Since these PDFs are for different patches in each field, we need to id-match th
 With the PDFs at hand, we calculate the S/N expected as a function of the number of bins; the details are discussed in [#16](https://github.com/LSSTDESC/HyperSupremeStructure-HSC-LSS/issues/16). The analysis is done by `bash_get_sn.sh`, which calls `get_sn_photoz_bins.py`. The output plots are in `/global/cscratch1/sd/awan/lsst_output/hsc_output`; some of them are shown in `hsc_sn_calculation.ipynb` 
 
 ### Decisions
-Given the SN vs. Nbin variation for the larger WIDE fields (XMMLSS, VVDS), we find that the SN plateaus for ~Nbin>7, with the fractional increase in SN decreasing with Nbin>=4. Therefore, for our analysis, we will use Nbin 4 and 6, with 0.15, 0.50, 0.75, 1.0, 1.5 as the bin edges for Nbin=4 and 0.15, 0.44, 0.59, 0.76, 0.92, 1.16,  1.5 for Nbin=6. The bin edges are found using z_best from ephor_ab as the point estimator with dn/dz calculated using z_MC histograms. 
+Given the SN vs. Nbin variation for the larger WIDE fields (XMMLSS, VVDS), we find that the SN plateaus for ~Nbin>7, with the fractional increase in SN decreasing with Nbin>=4. Therefore, for our analysis, we will use Nbin 4 and 6, with 0.15, 0.50, 0.75, 1.0, 1.5 as the bin edges for Nbin=4 and 0.15, 0.44, 0.59, 0.76, 0.92, 1.16,  1.5 for Nbin=6. These bin edges were found using z_best from ephor_ab as the point estimator with dn/dz calculated using z_MC histograms. 
 
 ## l / theta binning
 
