@@ -56,11 +56,14 @@ https://docs.google.com/document/d/1fRSv5x1JnIHwv0p1bVBddTREOR0NCUbmaBBNR53gOcs/
 
 in the WIDE fields.
 
-* Star-galaxy: 
+* Star-galaxy:
+ 
        iclassification_extendedness = 1
 
 * Depth cut:
+
        all bands = 24.5
+
        method = fluxerr
 
 ## Redshift code and binning
