@@ -5,6 +5,7 @@ Welcome to the HyperSupremeStructure-HSC-LSS wiki!
 * Prove to ourselves that our different tools work as expected
 * Identify problems in data structure or room for improvement
 * Prove viability of Fourier-space pipeline and showcase power of systematics deprojection.
+* Cross-check with a configuration space analysis.
 * Currently only LSS analysis of HSC data
 * Can we go after magnification?
 * Maybe galaxy bias measurement?
