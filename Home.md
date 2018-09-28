@@ -69,3 +69,5 @@ in the WIDE fields.
 ## Redshift code and binning
 
 ## l / theta binning
+
+## Some plots 
