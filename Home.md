@@ -28,6 +28,27 @@ https://docs.google.com/presentation/d/1R35XXV0Ho0qXv7y666qTVPzLOlwrg3_6SXo1yzaf
 LSS general notes, including minutes from telecons:
 https://docs.google.com/document/d/1fRSv5x1JnIHwv0p1bVBddTREOR0NCUbmaBBNR53gOcs/edit#
 
-# Current selection
+# 'Fiducial' selection
 
-(TBD)
+## Galaxy selection
+
+* Basic flag cuts as recommended by HSC paper (TBC):
+       detect_is_primary=True and
+       icmodel_flags_badcentroid=False and
+       icentroid_sdss_flags=False and
+       iflags_pixel_edge=False and
+       iflags_pixel_interpolated_center=False and
+       iflags_pixel_saturated_center=False and
+       iflags_pixel_cr_center=False and
+       iflags_pixel_bad=False and
+       iflags_pixel_suspect_center=False and
+       iflags_pixel_clipped_any=False 
+* Star-galaxy: 
+       iclassification_extendedness = 1
+* Depth cut:
+       all bands = 24.5
+       method = fluxerr
+
+## Redshift code and binning
+
+## l / theta binning
