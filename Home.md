@@ -33,27 +33,53 @@ https://docs.google.com/document/d/1fRSv5x1JnIHwv0p1bVBddTREOR0NCUbmaBBNR53gOcs/
 
 ## Galaxy selection
 
-* Basic flag cuts as recommended by HSC paper (TBC):
+* Basic flag cuts. This is a combination of the cuts used for the shear sample and of the strict photometry cuts (to omit the latter, remove all cuts on bands other than `i`):
 
-       detect_is_primary=True and
-
-       icmodel_flags_badcentroid=False and
-
-       icentroid_sdss_flags=False and
-
-       iflags_pixel_edge=False and
-
-       iflags_pixel_interpolated_center=False and
-
-       iflags_pixel_saturated_center=False and
-
-       iflags_pixel_cr_center=False and
-
-       iflags_pixel_bad=False and
-
-       iflags_pixel_suspect_center=False and
-
-       iflags_pixel_clipped_any=False 
+       forced.detect_is_primary=True and
+       forced.icmodel_flags_badcentroid=False and
+       forced.gcentroid_sdss_flags=False and
+       forced.rcentroid_sdss_flags=False and
+       forced.icentroid_sdss_flags=False and
+       forced.zcentroid_sdss_flags=False and
+       forced.ycentroid_sdss_flags=False and
+       forced.gflags_pixel_edge=False and
+       forced.rflags_pixel_edge=False and
+       forced.iflags_pixel_edge=False and
+       forced.zflags_pixel_edge=False and
+       forced.yflags_pixel_edge=False and
+       forced.gflags_pixel_interpolated_center=False and
+       forced.rflags_pixel_interpolated_center=False and
+       forced.iflags_pixel_interpolated_center=False and
+       forced.zflags_pixel_interpolated_center=False and
+       forced.yflags_pixel_interpolated_center=False and
+       forced.gflags_pixel_saturated_center=False and
+       forced.rflags_pixel_saturated_center=False and
+       forced.iflags_pixel_saturated_center=False and
+       forced.zflags_pixel_saturated_center=False and
+       forced.yflags_pixel_saturated_center=False and
+       forced.gflags_pixel_cr_center=False and
+       forced.rflags_pixel_cr_center=False and
+       forced.iflags_pixel_cr_center=False and
+       forced.zflags_pixel_cr_center=False and
+       forced.yflags_pixel_cr_center=False and
+       forced.gflags_pixel_bad=False and
+       forced.rflags_pixel_bad=False and
+       forced.iflags_pixel_bad=False and
+       forced.zflags_pixel_bad=False and
+       forced.yflags_pixel_bad=False and
+       forced.iflags_pixel_suspect_center=False and
+       forced.iflags_pixel_clipped_any=False and
+       forced.gcmodel_flux_flags=False and
+       forced.rcmodel_flux_flags=False and
+       forced.icmodel_flux_flags=False and
+       forced.zcmodel_flux_flags=False and
+       forced.ycmodel_flux_flags=False and
+       forced.gflux_psf_flags=False and
+       forced.rflux_psf_flags=False and
+       forced.iflux_psf_flags=False and
+       forced.zflux_psf_flags=False and
+       forced.yflux_psf_flags=False and
+       meas.ideblend_skipped=False
 
 in the WIDE fields.
 
@@ -63,8 +89,7 @@ in the WIDE fields.
 
 * Depth cut:
 
-       all bands = 24.5
-
+       dust-corrected i = 24.5
        method = fluxerr
 
 ## Redshift code and binning
