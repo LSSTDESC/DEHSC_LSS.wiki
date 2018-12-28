@@ -33,7 +33,7 @@ https://docs.google.com/document/d/1fRSv5x1JnIHwv0p1bVBddTREOR0NCUbmaBBNR53gOcs/
 
 ## Galaxy selection
 
-* Basic flag cuts. This is a combination of the cuts used for the shear sample and of the strict photometry cuts (to omit the latter, remove all cuts on bands other than `i`):
+* Basic flag cuts. This is a combination of the cuts used for the shear sample and of the strict photometry cuts. To omit the latter, and use only the shear sample cuts, remove all cuts on bands other than `i` below. We have also explored this case as a departure from the fiducial one.:
 
        forced.detect_is_primary=True and
        forced.icmodel_flags_badcentroid=False and
@@ -91,6 +91,13 @@ in the WIDE fields.
 
        dust-corrected i = 24.5
        method = fluxerr
+
+* Angular mask. Our fiducial choice is the default bright-object mask, provided in the DR1 public database. This is the so-called "Sirius" mask, which cuts out regions around bright stars and galaxies. The corresponding cuts are:
+
+       iflags_pixel_bright_object_center=False and
+       iflags_pixel_bright_object_any=False
+
+We have also explored the alternative "Arcturus" mask (https://arxiv.org/abs/1705.00622), which only cuts out stars, and uses a different masking radius. To use it, we had to download the code provided with the paper and run it on the downloaded catalogs to provide them with an additional `mask_Arcturus` flag. We use this mask as a departure from the fiducial choice.
 
 ## Redshift code and binning
 ### Code details
