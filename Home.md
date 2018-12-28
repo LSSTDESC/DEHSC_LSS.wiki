@@ -112,4 +112,24 @@ Given the SN vs. Nbin variation for the larger WIDE fields (XMMLSS, VVDS), we fi
 
 ## l / theta binning
 
+For our power spectrum measurements, we use top-hat bandpowers with the following edges (stored in `ell_binning/ell_bins_200.txt`)
+
+       100.0    200.0
+       200.0    300.0
+       300.0    400.0
+       400.0    600.0
+       600.0    800.0
+       800.0   1000.0
+      1000.0   1400.0
+      1400.0   1800.0
+      1800.0   2200.0
+      2200.0   3000.0
+      3000.0   3800.0
+      3800.0   4600.0
+      4600.0   6200.0
+      6200.0   7800.0
+      7800.0   9400.0
+
+These have been chosen as a compromise between resolution and inter-band uncorrelatedness.
+
 ## Some plots 
