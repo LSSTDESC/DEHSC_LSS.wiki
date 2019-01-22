@@ -20,9 +20,9 @@ Not all the options above are currently explored, but most of the relevant ones 
   * `dpj_bias.sacc` - Power spectrum deprojection bias. These files do not contain covariance or windows. Note that this bias has already been subtracted from the power spectrum stored in `power_spectra_wdpj.sacc`, so this file is mostly there in case we want to plot it.
 
 For the time being I would suggest using the files in directories 
-`/global/cscratch1/sd/damonge/HSC_ceci/WIDE_<field_name>_sirius_out/covana_noiana_msksirius_wssc_msksyst0_dpj0_dpb_bands1`
-or
-`/global/cscratch1/sd/damonge/HSC_ceci/WIDE_<field_name>_sirius_out/covsim_noiana_msksirius_wssc_msksyst0_dpj0_dpb_bands1`
-for either analytical or simulated covariances.
+* `/global/cscratch1/sd/damonge/HSC_ceci/WIDE_<field_name>_sirius_out/covana_noiana_msksirius_wssc_msksyst0_dpj0_dpb_bands1`
 
-For the time being I'd suggest focusing
+or
+* `/global/cscratch1/sd/damonge/HSC_ceci/WIDE_<field_name>_sirius_out/covsim_noiana_msksirius_wssc_msksyst0_dpj0_dpb_bands1`
+
+for either analytical or simulated covariances.
