@@ -11,7 +11,7 @@ Here:
   * `<w_or_wo>` is `w` or `wo`, depending on whether or not you've estimated the SSC contribution to the covariance.
   * `<syst_mask>` is 1 or 0, depending on whether or not you have masked the regions most contaminated by systematics.
   * `<dpj_level> is 0 or 1, depending on the number of contaminant templates you've deprojected. `dpj0` corresponds to deprojecting 1 depth map, 1 dust map, 1 star map and airmass, sky noise and seeing in all bands (for a total of 18 maps). `dpj1` corresponds to the same set as `dpj1` and ccdtemp, ellipt, exptime, nvisit and skylevel in all bands (for a total of 43 maps). `dpj1` is currently more unstable, so I'd suggest using `dpj0` for the time being.
-  * `<marg_band> is 1 or 0, depending on whether or not you've marginalized the observing condition maps over all bands.
+  * `<marg_band>` is 1 or 0, depending on whether or not you've marginalized the observing condition maps over all bands.
 Not all the options above are currently explored, but most of the relevant ones are
 * Inside this folder you'll find the following files (as well as other less relevant ones):
   * `power_spectra_wdpj.sacc` - Power spectra including contaminant deprojection. These files also include a covariance matrix and all bandpower window functions.
